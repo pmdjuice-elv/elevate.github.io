@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dennis | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 40px 20px;
+            animation: fadeDown 1.2s ease;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            opacity: 0.8;
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-top: 20px;
+            border: 4px solid #38bdf8;
+            transition: transform 0.4s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.1);
+        }
+
+        section {
+            padding: 60px 20px;
+            animation: fadeUp 1.5s ease;
+        }
+
+        button {
+            padding: 12px 30px;
+            background: #38bdf8;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 20px;
+            background: #0f172a;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        /* Animations */
+
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Dennis</h1>
+    <p>Web Developer | Creative Thinker | Tech Enthusiast</p>
+
+    <!-- Your Picture -->
+    <img src="dennis.jpeg" alt="Dennis Photo" class="profile-img">
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p style="max-width:600px; margin:20px auto; line-height:1.6;">
+        Hello! I'm Dennis, passionate about technology and building modern websites.
+        I enjoy learning new skills and creating clean, professional designs.
+    </p>
+
+    <button onclick="showMessage()">Contact Me via WhatsApp on 0257129114</button>
+</section>
+
+<footer>
+    © 2026 Dennis. All rights reserved.
+</footer>
+
+<script>
+function showMessage() {
+    alert("Thanks for visiting Dennis' website!");
+}
+</script>
+
+</body>
+</html>
